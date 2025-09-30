@@ -1,0 +1,27 @@
+/* App.css */
+
+/* Example hero section */
+.hero {
+  background-color: #f8f8f8;
+  padding: 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+/* Example button */
+.btn-primary {
+  background-color: #1d4ed8; /* Tailwind’s blue-700 */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af; /* Tailwind’s blue-800 */
+}
